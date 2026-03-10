@@ -1,0 +1,10 @@
+export declare function weatherDescription(code: number): string;
+export declare function aqiCategory(aqi: number): string;
+export declare function uvCategory(uv: number): string;
+export declare function truncate(text: string): string;
+export declare function formatTemperature(val: number, units: "metric" | "imperial"): string;
+export declare function formatWind(speed: number, dir: number, units: "metric" | "imperial"): string;
+export declare function formatCurrentWeatherMarkdown(data: Record<string, unknown>, locationName: string, units: "metric" | "imperial"): string;
+export declare function formatDailyForecastMarkdown(data: Record<string, unknown>, locationName: string, units: "metric" | "imperial"): string;
+export declare function formatAirQualityMarkdown(data: Record<string, unknown>, locationName: string): string;
+export declare function formatHourlyMarkdown(data: Record<string, unknown>, locationName: string, units: "metric" | "imperial", hoursAhead?: number): string;
